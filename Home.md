@@ -32,17 +32,17 @@ The range and severity of symptoms can vary widely. Common symptoms include diff
 
 
 People with autism may have following
-* ### Behavioural
+### Behavioural
 Inappropriate social interaction, poor eye contact,compulsive behaviour, impulsivity, repetitive movements, self-harm, or persistent repetition of words or actions.
-* ### Developmental
+### Developmental
 Learning disability or speech delay in a child.
-* ### Muscular
+### Muscular
 poor coordination or tic
-* ### Cognitive
+### Cognitive
 intense interest in a limited number of things or problem paying attention.
-* ### Psychological
+### Psychological
 unaware of others' emotions or depression
-* ### Speech
+### Speech
 speech disorder or abnormal tone of voice
-* ### Also common
+### Also common
 lack of empathy, anxiety, or sensitivity to sound
